@@ -1,9 +1,20 @@
+
 {
-  "name": "javascript-data-structures",
+  "name": "@beshenana/javascript-data-structures",
   "version": "1.0.0",
   "description": "A reusable JavaScript library implementing Stack, Queue, and Linked List data structures.",
-  "main": "src/index.js",
   "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "examples/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "example": "node examples/usage.js"
   },
@@ -15,5 +26,13 @@
     "linked-list"
   ],
   "author": "Beshenana",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Beshenana/javascript-data-structures.git"
+  },
+  "homepage": "https://github.com/Beshenana/javascript-data-structures#readme",
+  "bugs": {
+    "url": "https://github.com/Beshenana/javascript-data-structures/issues"
+  }
 }
